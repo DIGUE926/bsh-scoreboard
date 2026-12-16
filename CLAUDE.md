@@ -1,6 +1,6 @@
-# Gel des nouvelles fonctionnalités : LEVÉ par Digue le 2026-10-13
+# Gel des nouvelles fonctionnalités : IMPOSÉ par Digue le 2026-12-16
 
-- Le gel décidé le 2026-10-10 est terminé. Les nouveautés en attente sont listées dans « L'APRÈS-GEL PRIORITY » du CLAUDE.md de `bsh-web`.
+- Le gel est en vigueur (levé le 2026-10-13, remis le 2026-12-16) : aucune nouvelle fonctionnalité, seulement corrections, exactitude des stats et saisie de données. Voir la section « GEL » tout en haut du CLAUDE.md de `bsh-web` (file des nouveautés en attente). Seul Digue le lève.
 
 # Repères (2026-10-14)
 - Adresse : https://bsh-scoreboard.vercel.app (projet Vercel `bsh-scoreboard`), connexion avec le compte BSH.
